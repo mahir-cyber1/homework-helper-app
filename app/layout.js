@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import AppNavigation from "./components/AppNavigation";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -24,6 +25,7 @@ export default function RootLayout({ children }) {
     <html lang="de">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         {children}
+        <AppNavigation />
       </body>
     </html>
   );
